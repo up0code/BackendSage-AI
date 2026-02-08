@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 94%;
+    --foreground: 222.2 47.4% 11.2%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+    --primary: 207 70% 53%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 261 83% 64%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 28 80% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 207 70% 53%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 228 29% 10%;
+    --foreground: 210 40% 98%;
+    --card: 240 18% 15%;
+    --card-foreground: 210 40% 98%;
+    --popover: 228 29% 10%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 207 70% 53%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 261 83% 64%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 240 18% 15%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+    --accent: 28 80% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5% 24%;
+    --input: 240 5% 24%;
+    --ring: 207 70% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+  code {
+    @apply font-code;
+  }
+}

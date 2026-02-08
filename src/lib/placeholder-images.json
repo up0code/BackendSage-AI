@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "todo-api-image",
+      "description": "An image for the Todo API project.",
+      "imageUrl": "https://images.unsplash.com/photo-1753715613831-9e48eac86813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxub3RlYm9vayUyMGNoZWNrbGlzdHxlbnwwfHx8fDE3NzA1NDM3MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "notebook checklist"
+    },
+    {
+      "id": "auth-system-image",
+      "description": "An image for the Auth System project.",
+      "imageUrl": "https://images.unsplash.com/photo-1760708551303-91d03920b6df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWdpdGFsJTIwbG9ja3xlbnwwfHx8fDE3NzA0OTk3Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital lock"
+    },
+    {
+      "id": "ecommerce-api-image",
+      "description": "An image for the E-commerce API project.",
+      "imageUrl": "https://images.unsplash.com/photo-1594488518065-832318c2405b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2hvcHBpbmclMjBjYXJ0fGVufDB8fHx8MTc3MDQ4MDg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping cart"
+    },
+    {
+      "id": "chat-app-image",
+      "description": "An image for the Real-time Chat project.",
+      "imageUrl": "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcGVlY2glMjBidWJibGVzfGVufDB8fHx8MTc3MDU0MzcwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "speech bubbles"
+    }
+  ]
+}
